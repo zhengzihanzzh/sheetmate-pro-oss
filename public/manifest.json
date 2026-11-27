@@ -1,0 +1,59 @@
+{
+  "manifest_version": 3,
+  "name": "SheetMate Pro",
+  "version": "1.3.0",
+  "description": "飞书电子表格的纯本地多窗口预览、草稿编辑、飘色备注、搜索与对比工具",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlKhsqiBpvcPRd++urhJMTij0Xe2/Ol+tsEjr0vpfIfDvDTo1yYLERkhsYhLsKRE7D1HOAJ3LEZUvuvIl3zbuPUiRqXLhaXXNHqLXPUK/um7xfQpqE722E8EMpxD1QK+M3wA3H3ax8eE9hN3r9k5r1g1Iz9o49QLFlSdGzFT0jqBf4SpJrkldhR2prkQ1kziaRFW27WukQzeFnFXyyqJVQMyLfMrZ2MTa6iHIJ3s2r/NL5JXVveHhSvvZucUBM7G/HZA3kUtZl5CsMxGY7tAl4pusOJp1SMyAzvKs4mMjOOk1ziRcn9yK1l2gIvd/ykMql2xI2zknTllvSFaNqoXmowIDAQAB",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "打开 SheetMate Pro",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "permissions": [
+    "sidePanel",
+    "scripting",
+    "tabs",
+    "storage",
+    "unlimitedStorage",
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "https://*/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "sandbox": {
+    "pages": [
+      "sandbox.html"
+    ]
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'",
+    "sandbox": "sandbox allow-scripts allow-forms allow-popups allow-modals; script-src 'self' 'unsafe-inline' 'unsafe-eval' https: data: blob:; object-src 'self'"
+  }
+}

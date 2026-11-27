@@ -1,0 +1,29 @@
+elkjs 0.9.3 — Eclipse Public License v2.0 (EPL-2.0)
+=====================================================
+
+This product includes elkjs version 0.9.3, copied unmodified from the npm
+release and compiled as object code into the extension bundle. No changes
+were made to the elkjs source.
+
+Copyright (c) 2017 Kiel University and others.
+Copyright (c) 2019 TypeFox and others.
+Copyright (c) 2021 Kiel University and others.
+
+Licensed under the Eclipse Public License - v 2.0 (EPL-2.0). The full
+license text is provided in LICENSE.md alongside this notice.
+
+Corresponding source code (version 0.9.3, tag 0.9.3, commit
+a8304cf79fde75bc2ab1a89d28320f53f8637436):
+
+  https://github.com/kieler/elkjs/tree/0.9.3
+
+The matching source for this object code is publicly available at the URL
+above. Under EPL-2.0, recipients of the object code must be able to obtain
+the corresponding source.
+
+Vendored module note: elk.bundled.js contains a vendored one-line Worker
+alias (UMD module named "web-worker") carrying the header "Copyright 2020
+Google LLC, Apache License 2.0". This alias is part of the elkjs bundle,
+not the standalone npm package `web-worker@1.5.0`; that standalone package
+is installed in the dependency closure but is not shipped in the extension
+bundle.

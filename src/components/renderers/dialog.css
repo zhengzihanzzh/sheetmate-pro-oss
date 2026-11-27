@@ -1,0 +1,26 @@
+.dialog-view { gap: 14px; padding: 4px 2px; }
+.dialog-view .dlg-msg { width: 90%; max-width: 960px; min-width: 0; flex: none; border: 1px solid var(--border); border-radius: 12px; padding: 10px 14px; background: var(--message-bg, var(--panel)); color: var(--message-fg, var(--text)); }
+.dialog-view .align-left { align-self: flex-start; border-top-left-radius: 4px; }
+.dialog-view .align-right { align-self: flex-end; border-top-right-radius: 4px; }
+.dialog-view .dlg-msg.align-right { width: fit-content; max-width: 85%; }
+.dialog-view .dlg-role { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 7px; font-size: 11px; color: inherit; opacity: .8; letter-spacing: .3px; }
+.dlg-role-label { font-weight: 700; font-variant-numeric: tabular-nums; }
+.dlg-name { font-family: var(--mono); font-size: 10px; text-transform: none; }
+.dialog-view .dlg-tool { border: 1px solid var(--border-strong); border-radius: 7px; overflow: hidden; padding: 0; background: var(--panel); color: var(--text); margin: 7px 0 0; }
+.dialog-view .dlg-tool-title { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 6px 10px; margin: 0; border-bottom: 1px solid var(--border); background: var(--primary-bg); color: var(--text); }
+.dialog-view .tool-result .dlg-tool-title { background: var(--tool-header); }
+.dlg-tool-title > span { font-size: 10px; font-weight: 600; letter-spacing: .7px; }
+.dlg-tool-title strong { font-size: 12px; overflow-wrap: anywhere; }
+.dlg-tool-body { padding: 9px 10px; min-width: 0; }
+.dlg-tool-id { padding: 3px 10px 5px; font: 10px var(--mono); color: var(--text-2); overflow-wrap: anywhere; }
+.dlg-json { font: .93em/1.6 var(--mono); margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.dlg-json code.hljs { background: transparent; padding: 0; }
+.dialog-view .think { background: var(--subtle); color: var(--text); }
+.dialog-view .dlg-msg > .markdown-body h1, .dialog-view .dlg-msg > .markdown-body h2 { border-color: currentColor; }
+.message-color-settings { flex: 1; min-width: 200px; display: flex; flex-direction: column; gap: 6px; }
+.message-color-row { display: flex; gap: 10px; align-items: center; }
+.message-color-row > span { width: 82px; font-size: 11px; }
+.message-color-row input[type=color] { width: 40px; height: 26px; padding: 2px; cursor: pointer; }
+.message-color-row code { font: 11px var(--mono); color: var(--text-2); }
+.message-color-settings > button { align-self: flex-start; }
+@media (max-width: 460px) { .dialog-view .dlg-msg { width: 94%; padding: 9px 10px; } }

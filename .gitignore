@@ -1,0 +1,7 @@
+node_modules/
+dist/
+harness-dist/
+keys/
+*.pem
+*.zip
+*.log

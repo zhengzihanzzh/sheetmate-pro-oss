@@ -1,0 +1,90 @@
+{
+  "text_contents": [
+    {
+      "success": true,
+      "action_completed": true,
+      "resultType": "object",
+      "value": {
+        "checks": [
+          {
+            "name": "原生主题按钮",
+            "ok": true
+          },
+          {
+            "name": "刷新恢复自定义颜色",
+            "ok": true
+          },
+          {
+            "name": "对话搜索",
+            "ok": true,
+            "count": 5
+          },
+          {
+            "name": "主题保留消息和标注",
+            "ok": true
+          },
+          {
+            "name": "主题保留搜索",
+            "ok": true
+          },
+          {
+            "name": "显式message_index",
+            "ok": true
+          },
+          {
+            "name": "角色别名左右布局",
+            "ok": true
+          },
+          {
+            "name": "旧function_call和tool_use",
+            "ok": true
+          },
+          {
+            "name": "XML预览",
+            "ok": true
+          },
+          {
+            "name": "暗色编辑器",
+            "ok": true
+          },
+          {
+            "name": "主题切换保留编辑器实例",
+            "ok": true
+          },
+          {
+            "name": "主题切换保留草稿和备注",
+            "ok": true
+          },
+          {
+            "name": "light B6填满",
+            "ok": true,
+            "height": 1350.75
+          },
+          {
+            "name": "light B12填满",
+            "ok": true,
+            "height": 1327.5625
+          },
+          {
+            "name": "dark B6填满",
+            "ok": true,
+            "height": 1350.75
+          },
+          {
+            "name": "dark B12填满",
+            "ok": true,
+            "height": 1327.5625
+          }
+        ],
+        "ok": true
+      },
+      "truncated": false,
+      "elapsedMs": 1295,
+      "tab": {
+        "id": 1,
+        "url": "http://127.0.0.1:8776/",
+        "title": "SheetMate Pro Harness"
+      }
+    }
+  ]
+}

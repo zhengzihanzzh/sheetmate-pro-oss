@@ -1,0 +1,30 @@
+{
+  "text_contents": [
+    {
+      "success": true,
+      "action_completed": true,
+      "resultType": "object",
+      "value": {
+        "colorCheck": {
+          "userBg": "rgb(255, 255, 0)",
+          "userText": "rgb(0, 0, 0)",
+          "toolBg": "rgb(0, 85, 170)",
+          "toolText": "rgb(255, 255, 255)"
+        },
+        "lightKept": true,
+        "unchangedPane": true,
+        "persistedTheme": "dark",
+        "persistedUser": "#ffff00",
+        "persistedTool": "#0055aa",
+        "ok": true
+      },
+      "truncated": false,
+      "elapsedMs": 651,
+      "tab": {
+        "id": 1,
+        "url": "http://127.0.0.1:8776/",
+        "title": "SheetMate Pro Harness"
+      }
+    }
+  ]
+}

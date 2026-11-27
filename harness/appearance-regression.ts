@@ -1,0 +1,37 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { normalizeMessageColors, messageIndex, messageRole, readableText } from '../src/lib/appearance.ts';
+import { DEFAULT_MESSAGE_COLORS, DEFAULT_SETTINGS } from '../src/lib/types.ts';
+import { setSettings, useStore } from '../src/lib/store.ts';
+import { resolveContent } from '../src/lib/detect.ts';
+
+let count = 0;
+const equal = (a: unknown, b: unknown) => { assert.deepEqual(a, b); count++; };
+equal(normalizeMessageColors(undefined), DEFAULT_MESSAGE_COLORS);
+equal(normalizeMessageColors(null), DEFAULT_MESSAGE_COLORS);
+equal(normalizeMessageColors({ light: { tool: 'url(bad)', user: '#FFF' } }), DEFAULT_MESSAGE_COLORS);
+const edited = normalizeMessageColors({ dark: { tool: '#ABCDEF' } });
+equal(edited.dark.tool, '#abcdef');
+equal(edited.light, DEFAULT_MESSAGE_COLORS.light);
+equal(edited.dark.user, DEFAULT_MESSAGE_COLORS.dark.user);
+for (const [role, expected] of [['user','user'],['human','user'],['system','system'],['developer','system'],['assistant','assistant'],['ai','assistant'],['model','assistant'],['tool','tool'],['function','tool'],['unknown',null]]) equal(messageRole(role), expected);
+for (const [idx, expected] of [[0,0],[41,41],[-1,7],[1.5,7],['3',7],[null,7],[NaN,7]]) equal(messageIndex(idx,7),expected);
+const paneSnapshot = JSON.parse(JSON.stringify(useStore.getState().panes));
+const previous = { ...useStore.getState().settings };
+setSettings({ theme: 'dark', messageColors: edited });
+equal(useStore.getState().settings.theme, 'dark');
+equal(useStore.getState().settings.messageColors.dark.tool, '#abcdef');
+equal(useStore.getState().panes, paneSnapshot);
+setSettings({ theme: 'light' });
+equal(useStore.getState().settings.messageColors.dark.tool, '#abcdef');
+equal(useStore.getState().settings.legend, previous.legend);
+equal(useStore.getState().settings.columnTypes, previous.columnTypes);
+equal(DEFAULT_SETTINGS.messageColors, DEFAULT_MESSAGE_COLORS);
+const luminance = (hex: string) => { const c=hex.slice(1).match(/../g)!.map(v=>parseInt(v,16)/255).map(v=>v<=0.04045?v/12.92:((v+0.055)/1.055)**2.4); return c[0]*0.2126+c[1]*0.7152+c[2]*0.0722; };
+for(let i=0;i<=255;i++) { const bg='#'+i.toString(16).padStart(2,'0').repeat(3), a=luminance(bg), b=luminance(readableText(bg));assert.ok((Math.max(a,b)+0.05)/(Math.min(a,b)+0.05)>=4.5);count++; }
+const demo=JSON.parse(readFileSync(new URL('./dialog-demo.json',import.meta.url),'utf8'));
+equal(resolveContent(JSON.stringify(demo),null).type,'dialog');
+equal(demo.messages.map((m: any)=>m.message_index),Array.from({length:13},(_,i)=>i));
+equal(demo.messages.filter((m: any)=>m.role==='tool').length,2);
+for(const m of demo.messages) if(m.tool_calls) for(const c of m.tool_calls) equal(demo.messages.some((r: any)=>r.role==='tool'&&r.tool_call_id===c.id),true);
+console.info(`[主题/对话回归] ${count} 项通过：颜色迁移、文字对比度、角色/序号、设置隔离和演示工具对应关系`);

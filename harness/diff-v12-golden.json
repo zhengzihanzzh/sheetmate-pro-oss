@@ -1,0 +1,6059 @@
+[
+  {
+    "a": "hello 苹果\nline same\nold",
+    "b": "hello 香蕉\nline same\nnew extra",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          6,
+          8
+        ],
+        [
+          19,
+          22
+        ]
+      ],
+      "bRanges": [
+        [
+          6,
+          8
+        ],
+        [
+          19,
+          28
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            6,
+            8
+          ],
+          "b": [
+            6,
+            8
+          ]
+        },
+        {
+          "a": [
+            19,
+            22
+          ],
+          "b": [
+            19,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "hello 苹果\nline same\nold",
+    "b": "hello 香蕉\nline same\nnew extra",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          6,
+          8
+        ],
+        [
+          19,
+          22
+        ]
+      ],
+      "bRanges": [
+        [
+          6,
+          8
+        ],
+        [
+          19,
+          28
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            6,
+            8
+          ],
+          "b": [
+            6,
+            8
+          ]
+        },
+        {
+          "a": [
+            19,
+            22
+          ],
+          "b": [
+            19,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "hello 苹果\nline same\nold",
+    "b": "hello 香蕉\nline same\nnew extra",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          9
+        ],
+        [
+          19,
+          22
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          9
+        ],
+        [
+          19,
+          28
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            9
+          ],
+          "b": [
+            0,
+            9
+          ]
+        },
+        {
+          "a": [
+            19,
+            22
+          ],
+          "b": [
+            19,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "a\nb\nc\nd\ne",
+    "b": "x\nb\nc\ny\ne",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            1
+          ],
+          "b": [
+            0,
+            1
+          ]
+        },
+        {
+          "a": [
+            6,
+            7
+          ],
+          "b": [
+            6,
+            7
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "a\nb\nc\nd\ne",
+    "b": "x\nb\nc\ny\ne",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            1
+          ],
+          "b": [
+            0,
+            1
+          ]
+        },
+        {
+          "a": [
+            6,
+            7
+          ],
+          "b": [
+            6,
+            7
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "a\nb\nc\nd\ne",
+    "b": "x\nb\nc\ny\ne",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          2
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          2
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            2
+          ],
+          "b": [
+            0,
+            2
+          ]
+        },
+        {
+          "a": [
+            6,
+            8
+          ],
+          "b": [
+            6,
+            8
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "",
+    "b": "",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [],
+      "hunks": []
+    }
+  },
+  {
+    "a": "",
+    "b": "",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [],
+      "hunks": []
+    }
+  },
+  {
+    "a": "",
+    "b": "",
+    "mode": "line",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [],
+      "hunks": []
+    }
+  },
+  {
+    "a": "",
+    "b": "new",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          0,
+          3
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            0,
+            3
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "",
+    "b": "new",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          0,
+          3
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            0,
+            3
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "",
+    "b": "new",
+    "mode": "line",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          0,
+          3
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            0,
+            3
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "same",
+    "b": "same",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [],
+      "hunks": []
+    }
+  },
+  {
+    "a": "same",
+    "b": "same",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [],
+      "hunks": []
+    }
+  },
+  {
+    "a": "same",
+    "b": "same",
+    "mode": "line",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [],
+      "hunks": []
+    }
+  },
+  {
+    "a": "hello 😀 abc",
+    "b": "hello 😃 abc",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          7,
+          8
+        ]
+      ],
+      "bRanges": [
+        [
+          7,
+          8
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            7,
+            8
+          ],
+          "b": [
+            7,
+            8
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "hello 😀 abc",
+    "b": "hello 😃 abc",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          6,
+          8
+        ]
+      ],
+      "bRanges": [
+        [
+          6,
+          8
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            6,
+            8
+          ],
+          "b": [
+            6,
+            8
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "hello 😀 abc",
+    "b": "hello 😃 abc",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          12
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          12
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            12
+          ],
+          "b": [
+            0,
+            12
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "甲\n\n乙\n",
+    "b": "甲\n\n丙\n",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          3,
+          4
+        ]
+      ],
+      "bRanges": [
+        [
+          3,
+          4
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            3,
+            4
+          ],
+          "b": [
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "甲\n\n乙\n",
+    "b": "甲\n\n丙\n",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          3,
+          4
+        ]
+      ],
+      "bRanges": [
+        [
+          3,
+          4
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            3,
+            4
+          ],
+          "b": [
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "甲\n\n乙\n",
+    "b": "甲\n\n丙\n",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          3,
+          5
+        ]
+      ],
+      "bRanges": [
+        [
+          3,
+          5
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            3,
+            5
+          ],
+          "b": [
+            3,
+            5
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "foo bar baz",
+    "b": "foo big baz",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          5,
+          7
+        ]
+      ],
+      "bRanges": [
+        [
+          5,
+          7
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            5,
+            7
+          ],
+          "b": [
+            5,
+            7
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "foo bar baz",
+    "b": "foo big baz",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          4,
+          7
+        ]
+      ],
+      "bRanges": [
+        [
+          4,
+          7
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            4,
+            7
+          ],
+          "b": [
+            4,
+            7
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "foo bar baz",
+    "b": "foo big baz",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          11
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          11
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            11
+          ],
+          "b": [
+            0,
+            11
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "a  b",
+    "b": "a b",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            2,
+            3
+          ],
+          "b": null
+        }
+      ]
+    }
+  },
+  {
+    "a": "a  b",
+    "b": "a b",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            1,
+            2
+          ],
+          "b": null
+        },
+        {
+          "a": null,
+          "b": [
+            2,
+            2
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "a  b",
+    "b": "a b",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          4
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          3
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            4
+          ],
+          "b": [
+            0,
+            3
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "αβ\r\n中文\n末行",
+    "b": "αγ\r\n中文\n末尾",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "bRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            1,
+            2
+          ],
+          "b": [
+            1,
+            2
+          ]
+        },
+        {
+          "a": [
+            8,
+            9
+          ],
+          "b": [
+            8,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "αβ\r\n中文\n末行",
+    "b": "αγ\r\n中文\n末尾",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "bRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            1,
+            2
+          ],
+          "b": [
+            1,
+            2
+          ]
+        },
+        {
+          "a": [
+            8,
+            9
+          ],
+          "b": [
+            8,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "αβ\r\n中文\n末行",
+    "b": "αγ\r\n中文\n末尾",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          4
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          4
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            4
+          ],
+          "b": [
+            0,
+            4
+          ]
+        },
+        {
+          "a": [
+            7,
+            9
+          ],
+          "b": [
+            7,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\n 甲 \t 😀hello同一行\n😀\t ",
+    "b": "同一行\n 甲 \t同一行\nhello同一行\n😀\t ",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          8,
+          11
+        ]
+      ],
+      "bRanges": [
+        [
+          8,
+          12
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            8,
+            11
+          ],
+          "b": [
+            8,
+            12
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\n 甲 \t 😀hello同一行\n😀\t ",
+    "b": "同一行\n 甲 \t同一行\nhello同一行\n😀\t ",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          6,
+          11
+        ]
+      ],
+      "bRanges": [
+        [
+          6,
+          12
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            6,
+            11
+          ],
+          "b": [
+            6,
+            12
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\n 甲 \t 😀hello同一行\n😀\t ",
+    "b": "同一行\n 甲 \t同一行\nhello同一行\n😀\t ",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          4,
+          20
+        ]
+      ],
+      "bRanges": [
+        [
+          4,
+          21
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            4,
+            20
+          ],
+          "b": [
+            4,
+            21
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀😀\nhello\t hello甲banana\n苹果同一行\n",
+    "b": "😀😀\n甲ello\t hello甲banana\n苹果同一行\n",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          5,
+          6
+        ]
+      ],
+      "bRanges": [
+        [
+          5,
+          6
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            5,
+            6
+          ],
+          "b": [
+            5,
+            6
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀😀\nhello\t hello甲banana\n苹果同一行\n",
+    "b": "😀😀\n甲ello\t hello甲banana\n苹果同一行\n",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          5,
+          10
+        ]
+      ],
+      "bRanges": [
+        [
+          5,
+          10
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            5,
+            10
+          ],
+          "b": [
+            5,
+            10
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀😀\nhello\t hello甲banana\n苹果同一行\n",
+    "b": "😀😀\n甲ello\t hello甲banana\n苹果同一行\n",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          5,
+          25
+        ]
+      ],
+      "bRanges": [
+        [
+          5,
+          25
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            5,
+            25
+          ],
+          "b": [
+            5,
+            25
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "hello乙 甲\n😀甲hello乙hello乙-",
+    "b": "hel- 甲\n😀甲hello乙hello乙-",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          3,
+          6
+        ]
+      ],
+      "bRanges": [
+        [
+          3,
+          4
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            3,
+            6
+          ],
+          "b": [
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "hello乙 甲\n😀甲hello乙hello乙-",
+    "b": "hel- 甲\n😀甲hello乙hello乙-",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          6
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          4
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            6
+          ],
+          "b": [
+            0,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "hello乙 甲\n😀甲hello乙hello乙-",
+    "b": "hel- 甲\n😀甲hello乙hello乙-",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          9
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          7
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            9
+          ],
+          "b": [
+            0,
+            7
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "乙-\t\t苹果hello苹果同一行\n-乙 \n",
+    "b": "乙-\t\t苹果h\tllo苹果同一行\n-乙 \n",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          7,
+          8
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            7,
+            8
+          ],
+          "b": [
+            7,
+            8
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "乙-\t\t苹果hello苹果同一行\n-乙 \n",
+    "b": "乙-\t\t苹果h\tllo苹果同一行\n-乙 \n",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          6,
+          11
+        ]
+      ],
+      "bRanges": [
+        [
+          6,
+          11
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            6,
+            11
+          ],
+          "b": [
+            6,
+            11
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "乙-\t\t苹果hello苹果同一行\n-乙 \n",
+    "b": "乙-\t\t苹果h\tllo苹果同一行\n-乙 \n",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          17
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          17
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            17
+          ],
+          "b": [
+            0,
+            17
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana\n\nhello苹果-  同一行\nbanana乙😀",
+    "b": "\tanana\n\nhello苹果-  同一行\nbanana乙😀",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            0,
+            1
+          ],
+          "b": [
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana\n\nhello苹果-  同一行\nbanana乙😀",
+    "b": "\tanana\n\nhello苹果-  同一行\nbanana乙😀",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          6
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          6
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            6
+          ],
+          "b": [
+            0,
+            6
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana\n\nhello苹果-  同一行\nbanana乙😀",
+    "b": "\tanana\n\nhello苹果-  同一行\nbanana乙😀",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          7
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          7
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            7
+          ],
+          "b": [
+            0,
+            7
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\t 😀\thello苹果😀😀-同一行\n\t ",
+    "b": "\t 😀\thello苹果😀😀-同一行\n同一行\n",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          21,
+          25
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            21,
+            23
+          ],
+          "b": [
+            21,
+            25
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\t 😀\thello苹果😀😀-同一行\n\t ",
+    "b": "\t 😀\thello苹果😀😀-同一行\n同一行\n",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          20,
+          25
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            20,
+            23
+          ],
+          "b": [
+            20,
+            25
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\t 😀\thello苹果😀😀-同一行\n\t ",
+    "b": "\t 😀\thello苹果😀😀-同一行\n同一行\n",
+    "mode": "line",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          21,
+          25
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            21,
+            23
+          ],
+          "b": [
+            21,
+            25
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "hello😀-苹果苹果苹果 -苹果😀\t乙",
+    "b": "hello😀-苹果苹果苹果 - \ude00\t乙",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          16,
+          19
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            16,
+            19
+          ],
+          "b": [
+            16,
+            17
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "hello😀-苹果苹果苹果 -苹果😀\t乙",
+    "b": "hello😀-苹果苹果苹果 - \ude00\t乙",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          16,
+          20
+        ]
+      ],
+      "bRanges": [
+        [
+          16,
+          18
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            16,
+            20
+          ],
+          "b": [
+            16,
+            18
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "hello😀-苹果苹果苹果 -苹果😀\t乙",
+    "b": "hello😀-苹果苹果苹果 - \ude00\t乙",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          22
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          20
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            22
+          ],
+          "b": [
+            0,
+            20
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\nbanana\n-乙😀banana甲-hello--",
+    "b": "同一行\nban \n-乙😀banana甲-hello--",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          7,
+          10
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            7,
+            10
+          ],
+          "b": [
+            7,
+            8
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\nbanana\n-乙😀banana甲-hello--",
+    "b": "同一行\nban \n-乙😀banana甲-hello--",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          4,
+          11
+        ]
+      ],
+      "bRanges": [
+        [
+          4,
+          9
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            4,
+            11
+          ],
+          "b": [
+            4,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\nbanana\n-乙😀banana甲-hello--",
+    "b": "同一行\nban \n-乙😀banana甲-hello--",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          4,
+          11
+        ]
+      ],
+      "bRanges": [
+        [
+          4,
+          9
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            4,
+            11
+          ],
+          "b": [
+            4,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana同一行\n- 😀-hello苹果乙-banana\n",
+    "b": "banana同一行\n- 😀-hello苹果乙helloanana\n",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          23,
+          25
+        ]
+      ],
+      "bRanges": [
+        [
+          23,
+          28
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            23,
+            25
+          ],
+          "b": [
+            23,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana同一行\n- 😀-hello苹果乙-banana\n",
+    "b": "banana同一行\n- 😀-hello苹果乙helloanana\n",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          23,
+          30
+        ]
+      ],
+      "bRanges": [
+        [
+          23,
+          33
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            23,
+            30
+          ],
+          "b": [
+            23,
+            33
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana同一行\n- 😀-hello苹果乙-banana\n",
+    "b": "banana同一行\n- 😀-hello苹果乙helloanana\n",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          10,
+          31
+        ]
+      ],
+      "bRanges": [
+        [
+          10,
+          34
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            10,
+            31
+          ],
+          "b": [
+            10,
+            34
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "乙😀\n😀甲\t苹果-甲\nhello-",
+    "b": "乙😀\n😀甲甲\t苹果-甲\nhello-",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          7,
+          8
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            7,
+            8
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "乙😀\n😀甲\t苹果-甲\nhello-",
+    "b": "乙😀\n😀甲甲\t苹果-甲\nhello-",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          7,
+          8
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            7,
+            8
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "乙😀\n😀甲\t苹果-甲\nhello-",
+    "b": "乙😀\n😀甲甲\t苹果-甲\nhello-",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          4,
+          13
+        ]
+      ],
+      "bRanges": [
+        [
+          4,
+          14
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            4,
+            13
+          ],
+          "b": [
+            4,
+            14
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "-😀苹果😀😀\t\t\t-bananahellohello",
+    "b": "-😀苹果banana😀\t\t\t-bananahellohello",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          5,
+          7
+        ]
+      ],
+      "bRanges": [
+        [
+          5,
+          11
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            5,
+            7
+          ],
+          "b": [
+            5,
+            11
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "-😀苹果😀😀\t\t\t-bananahellohello",
+    "b": "-😀苹果banana😀\t\t\t-bananahellohello",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          5,
+          7
+        ]
+      ],
+      "bRanges": [
+        [
+          5,
+          11
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            5,
+            7
+          ],
+          "b": [
+            5,
+            11
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "-😀苹果😀😀\t\t\t-bananahellohello",
+    "b": "-😀苹果banana😀\t\t\t-bananahellohello",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          29
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          33
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            29
+          ],
+          "b": [
+            0,
+            33
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "hello-甲乙同一行\n\n😀-苹果banana同一行\n\t",
+    "b": "he\t-甲乙同一行\n\n😀-苹果banana同一行\n\t",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          2,
+          5
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            2,
+            5
+          ],
+          "b": [
+            2,
+            3
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "hello-甲乙同一行\n\n😀-苹果banana同一行\n\t",
+    "b": "he\t-甲乙同一行\n\n😀-苹果banana同一行\n\t",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          5
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          3
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            5
+          ],
+          "b": [
+            0,
+            3
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "hello-甲乙同一行\n\n😀-苹果banana同一行\n\t",
+    "b": "he\t-甲乙同一行\n\n😀-苹果banana同一行\n\t",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          12
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          10
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            12
+          ],
+          "b": [
+            0,
+            10
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\t同一行\n甲苹果同一行\n同一行\n\n甲甲-  ",
+    "b": "\t同一\t苹果同一行\n同一行\n\n甲甲-  ",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          3,
+          6
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            3,
+            6
+          ],
+          "b": [
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\t同一行\n甲苹果同一行\n同一行\n\n甲甲-  ",
+    "b": "\t同一\t苹果同一行\n同一行\n\n甲甲-  ",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          3,
+          6
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            3,
+            6
+          ],
+          "b": [
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\t同一行\n甲苹果同一行\n同一行\n\n甲甲-  ",
+    "b": "\t同一\t苹果同一行\n同一行\n\n甲甲-  ",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          12
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          10
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            12
+          ],
+          "b": [
+            0,
+            10
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana苹果乙 苹果😀苹果苹果--\n\n",
+    "b": "banana苹果乙 苹果😀苹果苹-\n\n",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          17,
+          19
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            17,
+            19
+          ],
+          "b": null
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana苹果乙 苹果😀苹果苹果--\n\n",
+    "b": "banana苹果乙 苹果😀苹果苹-\n\n",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          17,
+          19
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            17,
+            19
+          ],
+          "b": null
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana苹果乙 苹果😀苹果苹果--\n\n",
+    "b": "banana苹果乙 苹果😀苹果苹-\n\n",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          21
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          19
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            21
+          ],
+          "b": [
+            0,
+            19
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana苹果\t bananabanana-\n苹果banana😀同一行\n",
+    "b": "banana苹果\tbananabanana-\n苹果banana😀同一行\n",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            9,
+            10
+          ],
+          "b": null
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana苹果\t bananabanana-\n苹果banana😀同一行\n",
+    "b": "banana苹果\tbananabanana-\n苹果banana😀同一行\n",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            8,
+            8
+          ]
+        },
+        {
+          "a": [
+            9,
+            10
+          ],
+          "b": null
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana苹果\t bananabanana-\n苹果banana😀同一行\n",
+    "b": "banana苹果\tbananabanana-\n苹果banana😀同一行\n",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          24
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          23
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            24
+          ],
+          "b": [
+            0,
+            23
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀 乙😀😀😀\n😀😀 hellobanana",
+    "b": " 乙😀😀😀\n😀😀 hellobanana",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          2
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            0,
+            2
+          ],
+          "b": null
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀 乙😀😀😀\n😀😀 hellobanana",
+    "b": " 乙😀😀😀\n😀😀 hellobanana",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          2
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            0,
+            2
+          ],
+          "b": null
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀 乙😀😀😀\n😀😀 hellobanana",
+    "b": " 乙😀😀😀\n😀😀 hellobanana",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          11
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          9
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            11
+          ],
+          "b": [
+            0,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "- banana乙同一行\n苹果banana-\n 乙苹果",
+    "b": "- banana乙同一行\n苹果ban-ana-\n 乙苹果",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          18,
+          19
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            18,
+            19
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "- banana乙同一行\n苹果banana-\n 乙苹果",
+    "b": "- banana乙同一行\n苹果ban-ana-\n 乙苹果",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          15,
+          21
+        ]
+      ],
+      "bRanges": [
+        [
+          15,
+          22
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            15,
+            21
+          ],
+          "b": [
+            15,
+            22
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "- banana乙同一行\n苹果banana-\n 乙苹果",
+    "b": "- banana乙同一行\n苹果ban-ana-\n 乙苹果",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          13,
+          23
+        ]
+      ],
+      "bRanges": [
+        [
+          13,
+          24
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            13,
+            23
+          ],
+          "b": [
+            13,
+            24
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "乙苹果甲甲苹果\t\t😀苹果同一行\n\nbanana",
+    "b": "乙苹果甲甲苹果\t\t😀苹果同一行\n\nba同一行\nana",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          20,
+          21
+        ]
+      ],
+      "bRanges": [
+        [
+          20,
+          24
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            20,
+            21
+          ],
+          "b": [
+            20,
+            24
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "乙苹果甲甲苹果\t\t😀苹果同一行\n\nbanana",
+    "b": "乙苹果甲甲苹果\t\t😀苹果同一行\n\nba同一行\nana",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          18,
+          24
+        ]
+      ],
+      "bRanges": [
+        [
+          18,
+          27
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            18,
+            24
+          ],
+          "b": [
+            18,
+            27
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "乙苹果甲甲苹果\t\t😀苹果同一行\n\nbanana",
+    "b": "乙苹果甲甲苹果\t\t😀苹果同一行\n\nba同一行\nana",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          18,
+          24
+        ]
+      ],
+      "bRanges": [
+        [
+          18,
+          27
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            18,
+            24
+          ],
+          "b": [
+            18,
+            27
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "-同一行\n 甲hello banana同一行\n甲\t甲苹果",
+    "b": "-同一行\n 甲hellhelloo banana同一行\n甲\t甲苹果",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          11,
+          16
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            11,
+            16
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "-同一行\n 甲hello banana同一行\n甲\t甲苹果",
+    "b": "-同一行\n 甲hellhelloo banana同一行\n甲\t甲苹果",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          7,
+          12
+        ]
+      ],
+      "bRanges": [
+        [
+          7,
+          17
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            7,
+            12
+          ],
+          "b": [
+            7,
+            17
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "-同一行\n 甲hello banana同一行\n甲\t甲苹果",
+    "b": "-同一行\n 甲hellhelloo banana同一行\n甲\t甲苹果",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          5,
+          23
+        ]
+      ],
+      "bRanges": [
+        [
+          5,
+          28
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            5,
+            23
+          ],
+          "b": [
+            5,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\n苹果\t-苹果hello乙hello--  ",
+    "b": "同一行\n苹果\t-苹\tllo乙hello--  ",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          9,
+          12
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            9,
+            12
+          ],
+          "b": [
+            9,
+            10
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\n苹果\t-苹果hello乙hello--  ",
+    "b": "同一行\n苹果\t-苹\tllo乙hello--  ",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          9,
+          15
+        ]
+      ],
+      "bRanges": [
+        [
+          9,
+          13
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            9,
+            15
+          ],
+          "b": [
+            9,
+            13
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\n苹果\t-苹果hello乙hello--  ",
+    "b": "同一行\n苹果\t-苹\tllo乙hello--  ",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          4,
+          25
+        ]
+      ],
+      "bRanges": [
+        [
+          4,
+          23
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            4,
+            25
+          ],
+          "b": [
+            4,
+            23
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "bananahello-乙banana\t-苹果banana\tbananabanana",
+    "b": "bananahello-乙banana\t-苹果banana\tbananabananaana",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          42,
+          45
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            42,
+            45
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "bananahello-乙banana\t-苹果banana\tbananabanana",
+    "b": "bananahello-乙banana\t-苹果banana\tbananabananaana",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          42,
+          45
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            30,
+            30
+          ],
+          "b": null
+        },
+        {
+          "a": null,
+          "b": [
+            42,
+            45
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "bananahello-乙banana\t-苹果banana\tbananabanana",
+    "b": "bananahello-乙banana\t-苹果banana\tbananabananaana",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          42
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          45
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            42
+          ],
+          "b": [
+            0,
+            45
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "甲同一行\nhello甲-苹果hello同一行\nbanana-banana苹果",
+    "b": "甲同一行\nhello甲-苹果hello同一行bananaanana-banana苹果",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          23,
+          28
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            22,
+            23
+          ],
+          "b": null
+        },
+        {
+          "a": null,
+          "b": [
+            23,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "甲同一行\nhello甲-苹果hello同一行\nbanana-banana苹果",
+    "b": "甲同一行\nhello甲-苹果hello同一行bananaanana-banana苹果",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          28,
+          33
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            22,
+            23
+          ],
+          "b": null
+        },
+        {
+          "a": null,
+          "b": [
+            28,
+            33
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "甲同一行\nhello甲-苹果hello同一行\nbanana-banana苹果",
+    "b": "甲同一行\nhello甲-苹果hello同一行bananaanana-banana苹果",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          5,
+          38
+        ]
+      ],
+      "bRanges": [
+        [
+          5,
+          42
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            5,
+            38
+          ],
+          "b": [
+            5,
+            42
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\n甲 hello😀同一行\n-乙同一行\n乙hello😀",
+    "b": "\n甲 hello😀同一行\n-乙同一行\n乙hello\ud83dhello",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          27,
+          28
+        ]
+      ],
+      "bRanges": [
+        [
+          27,
+          32
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            27,
+            28
+          ],
+          "b": [
+            27,
+            32
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\n甲 hello😀同一行\n-乙同一行\n乙hello😀",
+    "b": "\n甲 hello😀同一行\n-乙同一行\n乙hello\ud83dhello",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          26,
+          28
+        ]
+      ],
+      "bRanges": [
+        [
+          26,
+          32
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            26,
+            28
+          ],
+          "b": [
+            26,
+            32
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\n甲 hello😀同一行\n-乙同一行\n乙hello😀",
+    "b": "\n甲 hello😀同一行\n-乙同一行\n乙hello\ud83dhello",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          20,
+          28
+        ]
+      ],
+      "bRanges": [
+        [
+          20,
+          32
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            20,
+            28
+          ],
+          "b": [
+            20,
+            32
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\n甲hello甲hellohello甲-甲  苹果",
+    "b": "同一行\n甲hello甲hellohbananao甲-甲  苹果",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          17,
+          20
+        ]
+      ],
+      "bRanges": [
+        [
+          17,
+          23
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            17,
+            20
+          ],
+          "b": [
+            17,
+            23
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\n甲hello甲hellohello甲-甲  苹果",
+    "b": "同一行\n甲hello甲hellohbananao甲-甲  苹果",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          11,
+          16
+        ]
+      ],
+      "bRanges": [
+        [
+          16,
+          24
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            11,
+            16
+          ],
+          "b": null
+        },
+        {
+          "a": null,
+          "b": [
+            16,
+            24
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\n甲hello甲hellohello甲-甲  苹果",
+    "b": "同一行\n甲hello甲hellohbananao甲-甲  苹果",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          4,
+          28
+        ]
+      ],
+      "bRanges": [
+        [
+          4,
+          31
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            4,
+            28
+          ],
+          "b": [
+            4,
+            31
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "- hello同一行\n甲hellobanana\t同一行\n\thello\t",
+    "b": "- hello同一行\n甲hellobanana\t同一行\n\thellbanana",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          33,
+          35
+        ]
+      ],
+      "bRanges": [
+        [
+          33,
+          39
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            33,
+            35
+          ],
+          "b": [
+            33,
+            39
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "- hello同一行\n甲hellobanana\t同一行\n\thello\t",
+    "b": "- hello同一行\n甲hellobanana\t同一行\n\thellbanana",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          29,
+          35
+        ]
+      ],
+      "bRanges": [
+        [
+          29,
+          39
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            29,
+            35
+          ],
+          "b": [
+            29,
+            39
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "- hello同一行\n甲hellobanana\t同一行\n\thello\t",
+    "b": "- hello同一行\n甲hellobanana\t同一行\n\thellbanana",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          28,
+          35
+        ]
+      ],
+      "bRanges": [
+        [
+          28,
+          39
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            28,
+            35
+          ],
+          "b": [
+            28,
+            39
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana \t\t\n- \t\tbanana😀乙",
+    "b": "banana \t\t\n- \t\t😀anana😀乙",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          14,
+          15
+        ]
+      ],
+      "bRanges": [
+        [
+          14,
+          16
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            14,
+            15
+          ],
+          "b": [
+            14,
+            16
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana \t\t\n- \t\tbanana😀乙",
+    "b": "banana \t\t\n- \t\t😀anana😀乙",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          14,
+          20
+        ]
+      ],
+      "bRanges": [
+        [
+          14,
+          21
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            14,
+            20
+          ],
+          "b": [
+            14,
+            21
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana \t\t\n- \t\tbanana😀乙",
+    "b": "banana \t\t\n- \t\t😀anana😀乙",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          10,
+          23
+        ]
+      ],
+      "bRanges": [
+        [
+          10,
+          24
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            10,
+            23
+          ],
+          "b": [
+            10,
+            24
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\t甲😀hello同一行\n😀\t-- 😀\n",
+    "b": "\tbanana甲😀hello同一行\n😀\t-- 😀\n",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          1,
+          7
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            1,
+            7
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\t甲😀hello同一行\n😀\t-- 😀\n",
+    "b": "\tbanana甲😀hello同一行\n😀\t-- 😀\n",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          1,
+          7
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            1,
+            7
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\t甲😀hello同一行\n😀\t-- 😀\n",
+    "b": "\tbanana甲😀hello同一行\n😀\t-- 😀\n",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          13
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          19
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            13
+          ],
+          "b": [
+            0,
+            19
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀 -甲😀\n\t\t同一行\n同一行\nhellobanana",
+    "b": "😀 甲\ude00\n\t\t同一行\n同一行\nhellobanana",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          3,
+          6
+        ]
+      ],
+      "bRanges": [
+        [
+          3,
+          4
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            3,
+            6
+          ],
+          "b": [
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀 -甲😀\n\t\t同一行\n同一行\nhellobanana",
+    "b": "😀 甲\ude00\n\t\t同一行\n同一行\nhellobanana",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          3,
+          6
+        ]
+      ],
+      "bRanges": [
+        [
+          3,
+          4
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            3,
+            6
+          ],
+          "b": [
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀 -甲😀\n\t\t同一行\n同一行\nhellobanana",
+    "b": "😀 甲\ude00\n\t\t同一行\n同一行\nhellobanana",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          8
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          6
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            8
+          ],
+          "b": [
+            0,
+            6
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\tbanana-banana乙\t乙乙\nhello苹果\n",
+    "b": "\tban苹果ana-banana乙\t乙乙\nhello苹果\n",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          4,
+          6
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            4,
+            6
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\tbanana-banana乙\t乙乙\nhello苹果\n",
+    "b": "\tban苹果ana-banana乙\t乙乙\nhello苹果\n",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          1,
+          7
+        ]
+      ],
+      "bRanges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            1,
+            7
+          ],
+          "b": [
+            1,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\tbanana-banana乙\t乙乙\nhello苹果\n",
+    "b": "\tban苹果ana-banana乙\t乙乙\nhello苹果\n",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          19
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          21
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            19
+          ],
+          "b": [
+            0,
+            21
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana甲hello😀同一行\n苹果 \nhello\n同一行\nhello",
+    "b": "banana甲hello😀同一行\n苹果 \nhellohello行\nhello",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          27,
+          30
+        ]
+      ],
+      "bRanges": [
+        [
+          27,
+          32
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            27,
+            30
+          ],
+          "b": [
+            27,
+            32
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana甲hello😀同一行\n苹果 \nhello\n同一行\nhello",
+    "b": "banana甲hello😀同一行\n苹果 \nhellohello行\nhello",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          27,
+          30
+        ]
+      ],
+      "bRanges": [
+        [
+          22,
+          27
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            22,
+            27
+          ]
+        },
+        {
+          "a": [
+            27,
+            30
+          ],
+          "b": null
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana甲hello😀同一行\n苹果 \nhello\n同一行\nhello",
+    "b": "banana甲hello😀同一行\n苹果 \nhellohello行\nhello",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          22,
+          32
+        ]
+      ],
+      "bRanges": [
+        [
+          22,
+          34
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            22,
+            32
+          ],
+          "b": [
+            22,
+            34
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "苹果\t\n\n\n 乙hello-\t苹果hello",
+    "b": "苹果\t\n\n\n 乙hel苹果\t苹果hello",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          11,
+          14
+        ]
+      ],
+      "bRanges": [
+        [
+          11,
+          13
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            11,
+            14
+          ],
+          "b": [
+            11,
+            13
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "苹果\t\n\n\n 乙hello-\t苹果hello",
+    "b": "苹果\t\n\n\n 乙hel苹果\t苹果hello",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          8,
+          14
+        ]
+      ],
+      "bRanges": [
+        [
+          8,
+          13
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            8,
+            14
+          ],
+          "b": [
+            8,
+            13
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "苹果\t\n\n\n 乙hello-\t苹果hello",
+    "b": "苹果\t\n\n\n 乙hel苹果\t苹果hello",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          6,
+          22
+        ]
+      ],
+      "bRanges": [
+        [
+          6,
+          21
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            6,
+            22
+          ],
+          "b": [
+            6,
+            21
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "苹果 苹果-乙\t😀甲\t\n乙甲",
+    "b": "苹果 苹果-乙\t😀甲乙甲",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            11,
+            13
+          ],
+          "b": null
+        }
+      ]
+    }
+  },
+  {
+    "a": "苹果 苹果-乙\t😀甲\t\n乙甲",
+    "b": "苹果 苹果-乙\t😀甲乙甲",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            11,
+            13
+          ],
+          "b": null
+        }
+      ]
+    }
+  },
+  {
+    "a": "苹果 苹果-乙\t😀甲\t\n乙甲",
+    "b": "苹果 苹果-乙\t😀甲乙甲",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          15
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          13
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            15
+          ],
+          "b": [
+            0,
+            13
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "  😀hello\n同一行\n苹果甲乙乙同一行\n-",
+    "b": "  😀hello\n同一行\n苹果甲\t同一行\n-",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          17,
+          19
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            17,
+            19
+          ],
+          "b": [
+            17,
+            18
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "  😀hello\n同一行\n苹果甲乙乙同一行\n-",
+    "b": "  😀hello\n同一行\n苹果甲\t同一行\n-",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          17,
+          19
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            17,
+            19
+          ],
+          "b": [
+            17,
+            18
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "  😀hello\n同一行\n苹果甲乙乙同一行\n-",
+    "b": "  😀hello\n同一行\n苹果甲\t同一行\n-",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          14,
+          23
+        ]
+      ],
+      "bRanges": [
+        [
+          14,
+          22
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            14,
+            23
+          ],
+          "b": [
+            14,
+            22
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "-甲同一行\n-hello甲--hello 苹果 ",
+    "b": "-甲同一行\n-hello甲--h😀llo 苹果 ",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          16,
+          17
+        ]
+      ],
+      "bRanges": [
+        [
+          16,
+          18
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            16,
+            17
+          ],
+          "b": [
+            16,
+            18
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "-甲同一行\n-hello甲--hello 苹果 ",
+    "b": "-甲同一行\n-hello甲--h😀llo 苹果 ",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          15,
+          20
+        ]
+      ],
+      "bRanges": [
+        [
+          15,
+          21
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            15,
+            20
+          ],
+          "b": [
+            15,
+            21
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "-甲同一行\n-hello甲--hello 苹果 ",
+    "b": "-甲同一行\n-hello甲--h😀llo 苹果 ",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          6,
+          24
+        ]
+      ],
+      "bRanges": [
+        [
+          6,
+          25
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            6,
+            24
+          ],
+          "b": [
+            6,
+            25
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "苹果乙\t\n同一行\n同一行\n\n-苹果\t😀苹果",
+    "b": "苹果乙\t\n同一行\n同一行\n\n-banana苹果\t😀苹果",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          15,
+          21
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            15,
+            21
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "苹果乙\t\n同一行\n同一行\n\n-苹果\t😀苹果",
+    "b": "苹果乙\t\n同一行\n同一行\n\n-banana苹果\t😀苹果",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          15,
+          21
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            15,
+            21
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "苹果乙\t\n同一行\n同一行\n\n-苹果\t😀苹果",
+    "b": "苹果乙\t\n同一行\n同一行\n\n-banana苹果\t😀苹果",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          14,
+          22
+        ]
+      ],
+      "bRanges": [
+        [
+          14,
+          28
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            14,
+            22
+          ],
+          "b": [
+            14,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀甲\t😀同一行\n同一行\n甲😀同一行\n苹果\n同一行\n",
+    "b": "😀甲\t😀同一行\n同一行\n同一行\n甲😀同一行\n苹果\n同一行\n",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          14,
+          18
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            14,
+            18
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀甲\t😀同一行\n同一行\n甲😀同一行\n苹果\n同一行\n",
+    "b": "😀甲\t😀同一行\n同一行\n同一行\n甲😀同一行\n苹果\n同一行\n",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          14,
+          18
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            14,
+            18
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀甲\t😀同一行\n同一行\n甲😀同一行\n苹果\n同一行\n",
+    "b": "😀甲\t😀同一行\n同一行\n同一行\n甲😀同一行\n苹果\n同一行\n",
+    "mode": "line",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          14,
+          18
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            14,
+            18
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "甲同一行\n\n-甲banana 😀 banana 😀",
+    "b": "甲同一行\n\n-甲banana 😀 b\nanana 😀",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            19,
+            20
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "甲同一行\n\n-甲banana 😀 banana 😀",
+    "b": "甲同一行\n\n-甲banana 😀 b\nanana 😀",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          18,
+          24
+        ]
+      ],
+      "bRanges": [
+        [
+          18,
+          25
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            18,
+            24
+          ],
+          "b": [
+            18,
+            25
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "甲同一行\n\n-甲banana 😀 banana 😀",
+    "b": "甲同一行\n\n-甲banana 😀 b\nanana 😀",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          6,
+          27
+        ]
+      ],
+      "bRanges": [
+        [
+          6,
+          28
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            6,
+            27
+          ],
+          "b": [
+            6,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\nhello  同一行\n 乙hello-同一行\n\n\n",
+    "b": "同一行\nhello  同一行\n 乙hello\t行\n\n\n",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          22,
+          25
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            22,
+            25
+          ],
+          "b": [
+            22,
+            23
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\nhello  同一行\n 乙hello-同一行\n\n\n",
+    "b": "同一行\nhello  同一行\n 乙hello\t行\n\n\n",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          22,
+          25
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            22,
+            25
+          ],
+          "b": [
+            22,
+            23
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\nhello  同一行\n 乙hello-同一行\n\n\n",
+    "b": "同一行\nhello  同一行\n 乙hello\t行\n\n\n",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          15,
+          27
+        ]
+      ],
+      "bRanges": [
+        [
+          15,
+          25
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            15,
+            27
+          ],
+          "b": [
+            15,
+            25
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\n banana甲甲hello\t😀  乙hello",
+    "b": "\n banana甲甲hello-\t😀  乙hello",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          15,
+          16
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            15,
+            16
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\n banana甲甲hello\t😀  乙hello",
+    "b": "\n banana甲甲hello-\t😀  乙hello",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          15,
+          16
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            15,
+            16
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\n banana甲甲hello\t😀  乙hello",
+    "b": "\n banana甲甲hello-\t😀  乙hello",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          1,
+          26
+        ]
+      ],
+      "bRanges": [
+        [
+          1,
+          27
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            1,
+            26
+          ],
+          "b": [
+            1,
+            27
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "甲bananabananahellobanana 甲hello-banana乙😀",
+    "b": "甲bananabananahellobana乙 甲hello-banana乙😀",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          22,
+          24
+        ]
+      ],
+      "bRanges": [
+        [
+          22,
+          23
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            22,
+            24
+          ],
+          "b": [
+            22,
+            23
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "甲bananabananahellobanana 甲hello-banana乙😀",
+    "b": "甲bananabananahellobana乙 甲hello-banana乙😀",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          1,
+          24
+        ]
+      ],
+      "bRanges": [
+        [
+          1,
+          23
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            1,
+            24
+          ],
+          "b": [
+            1,
+            23
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "甲bananabananahellobanana 甲hello-banana乙😀",
+    "b": "甲bananabananahellobana乙 甲hello-banana乙😀",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          41
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          40
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            41
+          ],
+          "b": [
+            0,
+            40
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\n苹果 \n甲苹果同一行\n苹果乙-苹果甲",
+    "b": "同一行\n苹果同一行\n甲苹果同一行\n苹果乙-苹果甲",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          6,
+          9
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            6,
+            7
+          ],
+          "b": [
+            6,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\n苹果 \n甲苹果同一行\n苹果乙-苹果甲",
+    "b": "同一行\n苹果同一行\n甲苹果同一行\n苹果乙-苹果甲",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          6,
+          10
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            6,
+            8
+          ],
+          "b": [
+            6,
+            10
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\n苹果 \n甲苹果同一行\n苹果乙-苹果甲",
+    "b": "同一行\n苹果同一行\n甲苹果同一行\n苹果乙-苹果甲",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          4,
+          8
+        ]
+      ],
+      "bRanges": [
+        [
+          4,
+          10
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            4,
+            8
+          ],
+          "b": [
+            4,
+            10
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "苹果-苹果\tbananabanana甲苹果\n 甲 ",
+    "b": "苹果-苹果\tbanana\nanana甲苹果\n 甲 ",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          12,
+          13
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            12,
+            13
+          ],
+          "b": [
+            12,
+            13
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "苹果-苹果\tbananabanana甲苹果\n 甲 ",
+    "b": "苹果-苹果\tbanana\nanana甲苹果\n 甲 ",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          6,
+          12
+        ]
+      ],
+      "bRanges": [
+        [
+          12,
+          18
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            6,
+            12
+          ],
+          "b": null
+        },
+        {
+          "a": null,
+          "b": [
+            12,
+            18
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "苹果-苹果\tbananabanana甲苹果\n 甲 ",
+    "b": "苹果-苹果\tbanana\nanana甲苹果\n 甲 ",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          22
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          22
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            22
+          ],
+          "b": [
+            0,
+            22
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "hello乙banana苹果同一行\nhello甲同一行\n\t乙😀\n",
+    "b": "hello乙banana苹果同一行\nhebanana甲同一行\n\t乙😀\n",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          20,
+          23
+        ]
+      ],
+      "bRanges": [
+        [
+          20,
+          26
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            20,
+            23
+          ],
+          "b": [
+            20,
+            26
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "hello乙banana苹果同一行\nhello甲同一行\n\t乙😀\n",
+    "b": "hello乙banana苹果同一行\nhebanana甲同一行\n\t乙😀\n",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          18,
+          23
+        ]
+      ],
+      "bRanges": [
+        [
+          18,
+          26
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            18,
+            23
+          ],
+          "b": [
+            18,
+            26
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "hello乙banana苹果同一行\nhello甲同一行\n\t乙😀\n",
+    "b": "hello乙banana苹果同一行\nhebanana甲同一行\n\t乙😀\n",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          18,
+          28
+        ]
+      ],
+      "bRanges": [
+        [
+          18,
+          31
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            18,
+            28
+          ],
+          "b": [
+            18,
+            31
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana\t\thello---hello乙banana-hello",
+    "b": "banana\t\thello---hello乙b nana-hello",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          23,
+          24
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            23,
+            24
+          ],
+          "b": [
+            23,
+            24
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana\t\thello---hello乙banana-hello",
+    "b": "banana\t\thello---hello乙b nana-hello",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          22,
+          28
+        ]
+      ],
+      "bRanges": [
+        [
+          22,
+          28
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            22,
+            28
+          ],
+          "b": [
+            22,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "banana\t\thello---hello乙banana-hello",
+    "b": "banana\t\thello---hello乙b nana-hello",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          34
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          34
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            34
+          ],
+          "b": [
+            0,
+            34
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\n甲-\n\n hello甲😀苹果 \n",
+    "b": "\n甲-\n\n hello甲😀苹果苹果 \n",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          16,
+          18
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            16,
+            18
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\n甲-\n\n hello甲😀苹果 \n",
+    "b": "\n甲-\n\n hello甲😀苹果苹果 \n",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          16,
+          18
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            16,
+            18
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\n甲-\n\n hello甲😀苹果 \n",
+    "b": "\n甲-\n\n hello甲😀苹果苹果 \n",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          5,
+          18
+        ]
+      ],
+      "bRanges": [
+        [
+          5,
+          20
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            5,
+            18
+          ],
+          "b": [
+            5,
+            20
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀-苹果甲乙-banana同一行\n😀😀苹果乙",
+    "b": "😀-苹果甲乙-banana同一行\n\n\ude00😀苹果乙",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          18,
+          19
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            18,
+            19
+          ],
+          "b": [
+            18,
+            19
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀-苹果甲乙-banana同一行\n😀😀苹果乙",
+    "b": "😀-苹果甲乙-banana同一行\n\n\ude00😀苹果乙",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          17,
+          20
+        ]
+      ],
+      "bRanges": [
+        [
+          17,
+          20
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            17,
+            20
+          ],
+          "b": [
+            17,
+            20
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀-苹果甲乙-banana同一行\n😀😀苹果乙",
+    "b": "😀-苹果甲乙-banana同一行\n\n\ude00😀苹果乙",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          18,
+          25
+        ]
+      ],
+      "bRanges": [
+        [
+          18,
+          25
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            18,
+            25
+          ],
+          "b": [
+            18,
+            25
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "乙乙hellohello甲😀\n乙\t乙\t-",
+    "b": "乙乙hellohello甲 \n乙\t乙\t-",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          13,
+          15
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            13,
+            15
+          ],
+          "b": [
+            13,
+            14
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "乙乙hellohello甲😀\n乙\t乙\t-",
+    "b": "乙乙hellohello甲 \n乙\t乙\t-",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          13,
+          16
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            13,
+            16
+          ],
+          "b": [
+            13,
+            15
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "乙乙hellohello甲😀\n乙\t乙\t-",
+    "b": "乙乙hellohello甲 \n乙\t乙\t-",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          16
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          15
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            16
+          ],
+          "b": [
+            0,
+            15
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "-😀乙乙-甲bananabananahello\nhello乙",
+    "b": "-😀乙乙同一行\n-甲bananabananahello\nhello乙",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          5,
+          9
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            5,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "-😀乙乙-甲bananabananahello\nhello乙",
+    "b": "-😀乙乙同一行\n-甲bananabananahello\nhello乙",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          5,
+          9
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            5,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "-😀乙乙-甲bananabananahello\nhello乙",
+    "b": "-😀乙乙同一行\n-甲bananabananahello\nhello乙",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          25
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          29
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            25
+          ],
+          "b": [
+            0,
+            29
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "-同一行\n 😀\n 苹果😀\nbananabanana ",
+    "b": "-同一行\n 😀\n甲果😀\nbananabanana ",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          9,
+          11
+        ]
+      ],
+      "bRanges": [
+        [
+          9,
+          10
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            9,
+            11
+          ],
+          "b": [
+            9,
+            10
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "-同一行\n 😀\n 苹果😀\nbananabanana ",
+    "b": "-同一行\n 😀\n甲果😀\nbananabanana ",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          8,
+          11
+        ]
+      ],
+      "bRanges": [
+        [
+          8,
+          10
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            8,
+            11
+          ],
+          "b": [
+            8,
+            10
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "-同一行\n 😀\n 苹果😀\nbananabanana ",
+    "b": "-同一行\n 😀\n甲果😀\nbananabanana ",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          9,
+          15
+        ]
+      ],
+      "bRanges": [
+        [
+          9,
+          14
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            9,
+            15
+          ],
+          "b": [
+            9,
+            14
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "苹果banana\t同一行\n甲乙甲\n😀hello hello",
+    "b": "苹果banana\t同一行\n甲乙甲\n😀hello h乙o",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          26,
+          29
+        ]
+      ],
+      "bRanges": [
+        [
+          26,
+          27
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            26,
+            29
+          ],
+          "b": [
+            26,
+            27
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "苹果banana\t同一行\n甲乙甲\n😀hello hello",
+    "b": "苹果banana\t同一行\n甲乙甲\n😀hello h乙o",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          25,
+          30
+        ]
+      ],
+      "bRanges": [
+        [
+          25,
+          28
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            25,
+            30
+          ],
+          "b": [
+            25,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "苹果banana\t同一行\n甲乙甲\n😀hello hello",
+    "b": "苹果banana\t同一行\n甲乙甲\n😀hello h乙o",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          17,
+          30
+        ]
+      ],
+      "bRanges": [
+        [
+          17,
+          28
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            17,
+            30
+          ],
+          "b": [
+            17,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀😀😀-hello-\n同一行\n乙- \t",
+    "b": "😀😀\ud83d😀\ude00-hello-\n同一行\n乙- \t",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          5,
+          7
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            5,
+            7
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀😀😀-hello-\n同一行\n乙- \t",
+    "b": "😀😀\ud83d😀\ude00-hello-\n同一行\n乙- \t",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            5,
+            7
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀😀😀-hello-\n同一行\n乙- \t",
+    "b": "😀😀\ud83d😀\ude00-hello-\n同一行\n乙- \t",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          14
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          16
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            14
+          ],
+          "b": [
+            0,
+            16
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\n乙甲\n-苹果甲乙😀甲乙banana",
+    "b": "同一行\n乙甲\n-苹果甲乙😀甲乙ban甲na",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          19,
+          20
+        ]
+      ],
+      "bRanges": [
+        [
+          19,
+          20
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            19,
+            20
+          ],
+          "b": [
+            19,
+            20
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\n乙甲\n-苹果甲乙😀甲乙banana",
+    "b": "同一行\n乙甲\n-苹果甲乙😀甲乙ban甲na",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          16,
+          22
+        ]
+      ],
+      "bRanges": [
+        [
+          16,
+          22
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            16,
+            22
+          ],
+          "b": [
+            16,
+            22
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\n乙甲\n-苹果甲乙😀甲乙banana",
+    "b": "同一行\n乙甲\n-苹果甲乙😀甲乙ban甲na",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          7,
+          22
+        ]
+      ],
+      "bRanges": [
+        [
+          7,
+          22
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            7,
+            22
+          ],
+          "b": [
+            7,
+            22
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "甲苹果同一行\n苹果\n\t\t- -同一行\n\t",
+    "b": "甲苹果同一行\n苹果\n\t\t- -同一行\t",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            18,
+            19
+          ],
+          "b": null
+        }
+      ]
+    }
+  },
+  {
+    "a": "甲苹果同一行\n苹果\n\t\t- -同一行\n\t",
+    "b": "甲苹果同一行\n苹果\n\t\t- -同一行\t",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            18,
+            19
+          ],
+          "b": null
+        },
+        {
+          "a": null,
+          "b": [
+            19,
+            19
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "甲苹果同一行\n苹果\n\t\t- -同一行\n\t",
+    "b": "甲苹果同一行\n苹果\n\t\t- -同一行\t",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          10,
+          20
+        ]
+      ],
+      "bRanges": [
+        [
+          10,
+          19
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            10,
+            20
+          ],
+          "b": [
+            10,
+            19
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀\n同一行\n\tbanana甲乙同一行\n同一行\n同一行\nbanana ",
+    "b": "😀\n同一行\n\tbanana甲乙同一行\n同一行\n同同一行\nbanana ",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          24,
+          25
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            24,
+            25
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀\n同一行\n\tbanana甲乙同一行\n同一行\n同一行\nbanana ",
+    "b": "😀\n同一行\n\tbanana甲乙同一行\n同一行\n同同一行\nbanana ",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          24,
+          25
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            24,
+            25
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀\n同一行\n\tbanana甲乙同一行\n同一行\n同一行\nbanana ",
+    "b": "😀\n同一行\n\tbanana甲乙同一行\n同一行\n同同一行\nbanana ",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          24,
+          28
+        ]
+      ],
+      "bRanges": [
+        [
+          24,
+          29
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            24,
+            28
+          ],
+          "b": [
+            24,
+            29
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "苹果hello乙  banana😀\t甲甲hello ",
+    "b": "苹果h-llo乙  banana😀\t甲甲hello ",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          3,
+          4
+        ]
+      ],
+      "bRanges": [
+        [
+          3,
+          4
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            3,
+            4
+          ],
+          "b": [
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "苹果hello乙  banana😀\t甲甲hello ",
+    "b": "苹果h-llo乙  banana😀\t甲甲hello ",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          2,
+          7
+        ]
+      ],
+      "bRanges": [
+        [
+          2,
+          7
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            2,
+            7
+          ],
+          "b": [
+            2,
+            7
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "苹果hello乙  banana😀\t甲甲hello ",
+    "b": "苹果h-llo乙  banana😀\t甲甲hello ",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          0,
+          27
+        ]
+      ],
+      "bRanges": [
+        [
+          0,
+          27
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            0,
+            27
+          ],
+          "b": [
+            0,
+            27
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀同一行\nbananabanana😀\t\t 乙同一行\n😀😀",
+    "b": "😀同一行\nbananabanana😀\t\n 乙同一行\n😀😀",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            21,
+            22
+          ],
+          "b": [
+            21,
+            22
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀同一行\nbananabanana😀\t\t 乙同一行\n😀😀",
+    "b": "😀同一行\nbananabanana😀\t\n 乙同一行\n😀😀",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            20,
+            23
+          ],
+          "b": [
+            20,
+            23
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀同一行\nbananabanana😀\t\t 乙同一行\n😀😀",
+    "b": "😀同一行\nbananabanana😀\t\n 乙同一行\n😀😀",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          6,
+          28
+        ]
+      ],
+      "bRanges": [
+        [
+          6,
+          28
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            6,
+            28
+          ],
+          "b": [
+            6,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "  同一行\n-😀banana😀\t苹果hello苹果同一行\n",
+    "b": "  同一行\n-😀bananaanana😀\t苹果hello苹果同一行\n",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          15,
+          20
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            15,
+            20
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "  同一行\n-😀banana😀\t苹果hello苹果同一行\n",
+    "b": "  同一行\n-😀bananaanana😀\t苹果hello苹果同一行\n",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          15,
+          20
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            9,
+            9
+          ],
+          "b": null
+        },
+        {
+          "a": null,
+          "b": [
+            15,
+            20
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "  同一行\n-😀banana😀\t苹果hello苹果同一行\n",
+    "b": "  同一行\n-😀bananaanana😀\t苹果hello苹果同一行\n",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          6,
+          31
+        ]
+      ],
+      "bRanges": [
+        [
+          6,
+          36
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            6,
+            31
+          ],
+          "b": [
+            6,
+            36
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\n-苹果\nhello😀bananabanana-😀-甲",
+    "b": "同一行\n-苹果\nhello😀ban abanana-😀-甲",
+    "mode": "char",
+    "expected": {
+      "aRanges": [
+        [
+          18,
+          20
+        ]
+      ],
+      "bRanges": [],
+      "hunks": [
+        {
+          "a": [
+            18,
+            20
+          ],
+          "b": [
+            18,
+            19
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\n-苹果\nhello😀bananabanana-😀-甲",
+    "b": "同一行\n-苹果\nhello😀ban abanana-😀-甲",
+    "mode": "word",
+    "expected": {
+      "aRanges": [
+        [
+          21,
+          27
+        ]
+      ],
+      "bRanges": [
+        [
+          15,
+          20
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            15,
+            20
+          ]
+        },
+        {
+          "a": [
+            21,
+            27
+          ],
+          "b": null
+        }
+      ]
+    }
+  },
+  {
+    "a": "同一行\n-苹果\nhello😀bananabanana-😀-甲",
+    "b": "同一行\n-苹果\nhello😀ban abanana-😀-甲",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          8,
+          32
+        ]
+      ],
+      "bRanges": [
+        [
+          8,
+          31
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            8,
+            32
+          ],
+          "b": [
+            8,
+            31
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\tbanana-甲同一行\n\t\t-hello甲甲hello",
+    "b": "\tbanana-甲同一行\n乙\t-hello甲甲hello",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          13,
+          14
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            13,
+            14
+          ],
+          "b": [
+            13,
+            14
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\tbanana-甲同一行\n\t\t-hello甲甲hello",
+    "b": "\tbanana-甲同一行\n乙\t-hello甲甲hello",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          12,
+          15
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            12,
+            15
+          ],
+          "b": [
+            12,
+            15
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "\tbanana-甲同一行\n\t\t-hello甲甲hello",
+    "b": "\tbanana-甲同一行\n乙\t-hello甲甲hello",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          13,
+          28
+        ]
+      ],
+      "bRanges": [
+        [
+          13,
+          28
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            13,
+            28
+          ],
+          "b": [
+            13,
+            28
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀\t乙hello同一行\n 同一行\n-hello \n乙",
+    "b": "😀\t乙hello同一行\n 同一行\n甲-hello \n乙",
+    "mode": "char",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          18,
+          19
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            18,
+            19
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀\t乙hello同一行\n 同一行\n-hello \n乙",
+    "b": "😀\t乙hello同一行\n 同一行\n甲-hello \n乙",
+    "mode": "word",
+    "expected": {
+      "aRanges": [],
+      "bRanges": [
+        [
+          18,
+          19
+        ]
+      ],
+      "hunks": [
+        {
+          "a": null,
+          "b": [
+            18,
+            19
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "a": "😀\t乙hello同一行\n 同一行\n-hello \n乙",
+    "b": "😀\t乙hello同一行\n 同一行\n甲-hello \n乙",
+    "mode": "line",
+    "expected": {
+      "aRanges": [
+        [
+          18,
+          26
+        ]
+      ],
+      "bRanges": [
+        [
+          18,
+          27
+        ]
+      ],
+      "hunks": [
+        {
+          "a": [
+            18,
+            26
+          ],
+          "b": [
+            18,
+            27
+          ]
+        }
+      ]
+    }
+  }
+]

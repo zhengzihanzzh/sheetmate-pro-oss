@@ -1,0 +1,58 @@
+[
+  {
+    "cell": "B2",
+    "text": "# SheetMate 预览示例\n\n这是一段 **加粗**、*斜体*、~~删除线~~ 和 `行内代码`。\n\n> 搜索关键词：预览测试。可以选中这段文字添加飘色或备注。\n\n## 列表与待办\n- Markdown 渲染\n- 多窗口并排查看\n\n1. 点击示例单元格\n2. 打开插件的“预览”\n\n- [x] 准备示例数据\n- [ ] 检查搜索与标注\n\n## 表格\n| 项目 | 状态 | 数量 |\n| --- | --- | ---: |\n| JSON | 已准备 | 3 |\n| Markdown | 已准备 | 2 |\n\n## 代码高亮\n```python\ndef greet(name):\n    return f\"你好，{name}！\"\n\nprint(greet(\"预览测试\"))\n```\n\n## 数学公式\n行内公式：$E = mc^2$。\n\n$$\n\\frac{1}{n}\\sum_{i=1}^{n}x_i = \\bar{x}\n$$\n\n[打开示例网页](https://example.com)\n"
+  },
+  {
+    "cell": "B3",
+    "text": "纯文本预览测试\n这是第一行：中文、English、数字 12345。\n这是第二行：保留换行与空格。\n  这一行有两个前导空格。\n搜索关键词：预览测试。\n可以选中这句话添加飘色和备注，再切换单元格检查是否保留。\n这些标记按原文显示：**加粗标记**、# 标题标记、<tag>标签</tag>。"
+  },
+  {
+    "cell": "B4",
+    "text": "{\n  \"case_id\": \"preview-001\",\n  \"title\": \"预览测试\",\n  \"enabled\": true,\n  \"score\": 0.95,\n  \"empty_value\": null,\n  \"tags\": [\n    \"示例\",\n    \"搜索\",\n    \"飘色\"\n  ],\n  \"details\": {\n    \"summary\": \"## 测试说明\\n\\n这是 **JSON 中的 Markdown 字符串**。\\n\\n- 搜索关键词：预览测试\\n- 勾选“字符串按 Markdown 渲染”查看效果\",\n    \"items\": [\n      {\n        \"name\": \"标题\",\n        \"passed\": true\n      },\n      {\n        \"name\": \"备注\",\n        \"passed\": false\n      }\n    ],\n    \"escaped_text\": \"第一行\\n第二行\\t制表符\\n他说：\\\"可以预览\\\"\"\n  }\n}"
+  },
+  {
+    "cell": "B5",
+    "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<preview case-id=\"preview-001\" xmlns:sm=\"urn:sheetmate:demo\">\n  <title>预览测试</title>\n  <sm:status enabled=\"true\">已准备</sm:status>\n  <items>\n    <item id=\"001\"><name>Markdown</name><score>0.95</score></item>\n    <item id=\"002\"><name>JSON</name><score>0.98</score></item>\n  </items>\n  <note><![CDATA[选中这段文字添加飘色或备注，测试 & < > 字符保真。]]></note>\n  <empty />\n</preview>"
+  },
+  {
+    "cell": "B6",
+    "text": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"utf-8\">\n<title>HTML 预览测试</title>\n<style>\nbody { font-family: sans-serif; margin: 24px; color: #1f2937; }\n.card { padding: 20px; border: 1px solid #dbeafe; border-radius: 12px; background: #eff6ff; }\nbutton { padding: 8px 16px; border: 0; border-radius: 6px; background: #2563eb; color: white; cursor: pointer; }\ntable { margin: 16px 0; border-collapse: collapse; }\nth, td { padding: 8px 16px; border: 1px solid #cbd5e1; }\n</style>\n</head>\n<body>\n<div class=\"card\">\n  <h1>HTML 预览测试</h1>\n  <p>这是带样式和交互的示例卡片。</p>\n  <table><tr><th>格式</th><th>状态</th></tr><tr><td>HTML</td><td>已准备</td></tr></table>\n  <button onclick=\"document.getElementById('result').textContent='点击成功：HTML 交互正常！'\">点我测试</button>\n  <p id=\"result\">等待点击</p>\n</div>\n</body>\n</html>"
+  },
+  {
+    "cell": "B7",
+    "text": "flowchart TD\n    A[点击示例单元格] --> B[读取原文]\n    B --> C{识别格式}\n    C -->|Markdown| D[渲染标题与列表]\n    C -->|JSON| E[展示字段树]\n    C -->|其他格式| F[显示对应预览]\n    D --> G[搜索与飘色备注]\n    E --> G\n    F --> G"
+  },
+  {
+    "cell": "B8",
+    "text": "{\n  \"messages\": [\n    {\n      \"role\": \"system\",\n      \"content\": \"你是用于测试对话渲染的演示助手。\"\n    },\n    {\n      \"role\": \"user\",\n      \"content\": \"请介绍这张示例图片，并列出需要测试的功能。\"\n    },\n    {\n      \"role\": \"assistant\",\n      \"content\": [\n        {\n          \"type\": \"text\",\n          \"text\": \"## 对话预览测试\\n\\n下面是一张演示图片。\\n\\n- **角色区分**：system、user、assistant\\n- **富内容**：Markdown 与图片\\n- **交互功能**：搜索“预览测试”，选中文字飘色或备注\"\n        },\n        {\n          \"type\": \"image_url\",\n          \"image_url\": {\n            \"url\": \"https://interactive-examples.mdn.mozilla.net/media/cc0-images/painted-hand-298-332.jpg\"\n          }\n        }\n      ]\n    },\n    {\n      \"role\": \"user\",\n      \"content\": \"收到，我会切换单元格检查内容是否保留。\"\n    },\n    {\n      \"role\": \"assistant\",\n      \"content\": \"可以把本窗口锁定，再加载其他示例到另一个窗口，测试并排预览。\"\n    }\n  ]\n}"
+  },
+  {
+    "cell": "B9",
+    "text": "https://interactive-examples.mdn.mozilla.net/media/cc0-images/painted-hand-298-332.jpg"
+  },
+  {
+    "cell": "B10",
+    "text": "https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3"
+  },
+  {
+    "cell": "B11",
+    "text": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+  },
+  {
+    "cell": "B12",
+    "text": "https://example.com"
+  },
+  {
+    "cell": "B13",
+    "text": "格式\t状态\t搜索关键词\nMarkdown\t已准备\t预览测试\nJSON\t已准备\t字段路径\nHTML\t已准备\t按钮交互"
+  },
+  {
+    "cell": "B14",
+    "text": "格式,状态,说明\nMarkdown,已准备,\"标题、列表和公式\"\nJSON,已准备,\"字段树与字符串渲染\"\nHTML,已准备,\"样式与按钮交互\""
+  },
+  {
+    "cell": "B15",
+    "text": "# 反转义预览测试\\n\\n这是 **加粗文字**。\\n- 第一项\\n- 第二项\\n\\n制表符示例：字段\\t内容\\n引号示例：\\\"你好\\\""
+  }
+]

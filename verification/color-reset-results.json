@@ -1,0 +1,23 @@
+{
+  "text_contents": [
+    {
+      "success": true,
+      "action_completed": true,
+      "resultType": "object",
+      "value": {
+        "allRoles": true,
+        "independent": true,
+        "resetLight": true,
+        "resetDark": true,
+        "ok": true
+      },
+      "truncated": false,
+      "elapsedMs": 314,
+      "tab": {
+        "id": 1,
+        "url": "http://127.0.0.1:8776/",
+        "title": "SheetMate Pro Harness"
+      }
+    }
+  ]
+}

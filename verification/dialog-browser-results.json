@@ -1,0 +1,230 @@
+{
+  "text_contents": [
+    {
+      "success": true,
+      "action_completed": true,
+      "resultType": "object",
+      "value": {
+        "messageChecks": [
+          {
+            "index": 0,
+            "header": "#0 SYSTEM",
+            "role": "system",
+            "alignment": "flex-start",
+            "background": "rgb(242, 243, 245)",
+            "ok": true
+          },
+          {
+            "index": 1,
+            "header": "#1 USER",
+            "role": "user",
+            "alignment": "flex-end",
+            "background": "rgb(232, 240, 255)",
+            "ok": true
+          },
+          {
+            "index": 2,
+            "header": "#2 ASSISTANT",
+            "role": "assistant",
+            "alignment": "flex-start",
+            "background": "rgb(255, 255, 255)",
+            "ok": true
+          },
+          {
+            "index": 3,
+            "header": "#3 USER",
+            "role": "user",
+            "alignment": "flex-end",
+            "background": "rgb(232, 240, 255)",
+            "ok": true
+          },
+          {
+            "index": 4,
+            "header": "#4 ASSISTANT",
+            "role": "assistant",
+            "alignment": "flex-start",
+            "background": "rgb(255, 255, 255)",
+            "ok": true
+          },
+          {
+            "index": 5,
+            "header": "#5 USER",
+            "role": "user",
+            "alignment": "flex-end",
+            "background": "rgb(232, 240, 255)",
+            "ok": true
+          },
+          {
+            "index": 6,
+            "header": "#6 ASSISTANT",
+            "role": "assistant",
+            "alignment": "flex-start",
+            "background": "rgb(255, 255, 255)",
+            "ok": true
+          },
+          {
+            "index": 7,
+            "header": "#7 TOOL",
+            "role": "tool",
+            "alignment": "flex-start",
+            "background": "rgb(241, 234, 251)",
+            "ok": true
+          },
+          {
+            "index": 8,
+            "header": "#8 ASSISTANT",
+            "role": "assistant",
+            "alignment": "flex-start",
+            "background": "rgb(255, 255, 255)",
+            "ok": true
+          },
+          {
+            "index": 9,
+            "header": "#9 TOOL",
+            "role": "tool",
+            "alignment": "flex-start",
+            "background": "rgb(241, 234, 251)",
+            "ok": true
+          },
+          {
+            "index": 10,
+            "header": "#10 ASSISTANT",
+            "role": "assistant",
+            "alignment": "flex-start",
+            "background": "rgb(255, 255, 255)",
+            "ok": true
+          },
+          {
+            "index": 11,
+            "header": "#11 USER",
+            "role": "user",
+            "alignment": "flex-end",
+            "background": "rgb(232, 240, 255)",
+            "ok": true
+          },
+          {
+            "index": 12,
+            "header": "#12 ASSISTANT",
+            "role": "assistant",
+            "alignment": "flex-start",
+            "background": "rgb(255, 255, 255)",
+            "ok": true
+          }
+        ],
+        "tools": {
+          "calls": 2,
+          "results": 2,
+          "jsonReturn": true,
+          "nullAssistantContent": true,
+          "thinking": 1,
+          "image": 1
+        },
+        "widths": [
+          {
+            "width": 360,
+            "ok": true
+          },
+          {
+            "width": 520,
+            "ok": true
+          },
+          {
+            "width": 960,
+            "ok": true
+          }
+        ],
+        "darkChecks": [
+          {
+            "index": 0,
+            "background": "rgb(48, 52, 61)",
+            "color": "rgb(255, 255, 255)",
+            "ok": true
+          },
+          {
+            "index": 1,
+            "background": "rgb(37, 63, 99)",
+            "color": "rgb(255, 255, 255)",
+            "ok": true
+          },
+          {
+            "index": 2,
+            "background": "rgb(40, 44, 52)",
+            "color": "rgb(255, 255, 255)",
+            "ok": true
+          },
+          {
+            "index": 3,
+            "background": "rgb(37, 63, 99)",
+            "color": "rgb(255, 255, 255)",
+            "ok": true
+          },
+          {
+            "index": 4,
+            "background": "rgb(40, 44, 52)",
+            "color": "rgb(255, 255, 255)",
+            "ok": true
+          },
+          {
+            "index": 5,
+            "background": "rgb(37, 63, 99)",
+            "color": "rgb(255, 255, 255)",
+            "ok": true
+          },
+          {
+            "index": 6,
+            "background": "rgb(40, 44, 52)",
+            "color": "rgb(255, 255, 255)",
+            "ok": true
+          },
+          {
+            "index": 7,
+            "background": "rgb(58, 46, 75)",
+            "color": "rgb(255, 255, 255)",
+            "ok": true
+          },
+          {
+            "index": 8,
+            "background": "rgb(40, 44, 52)",
+            "color": "rgb(255, 255, 255)",
+            "ok": true
+          },
+          {
+            "index": 9,
+            "background": "rgb(58, 46, 75)",
+            "color": "rgb(255, 255, 255)",
+            "ok": true
+          },
+          {
+            "index": 10,
+            "background": "rgb(40, 44, 52)",
+            "color": "rgb(255, 255, 255)",
+            "ok": true
+          },
+          {
+            "index": 11,
+            "background": "rgb(37, 63, 99)",
+            "color": "rgb(255, 255, 255)",
+            "ok": true
+          },
+          {
+            "index": 12,
+            "background": "rgb(40, 44, 52)",
+            "color": "rgb(255, 255, 255)",
+            "ok": true
+          }
+        ],
+        "dataUnchanged": true,
+        "theme": "dark",
+        "errors": [],
+        "ok": true
+      },
+      "truncated": false,
+      "elapsedMs": 468,
+      "tab": {
+        "id": 1,
+        "url": "http://127.0.0.1:8776/",
+        "title": "SheetMate Pro Harness"
+      }
+    }
+  ]
+}

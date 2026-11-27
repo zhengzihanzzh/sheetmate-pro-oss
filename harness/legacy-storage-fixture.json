@@ -1,0 +1,174 @@
+{
+  "sm:migration:1.1.1-one-pane": true,
+  "sm:state": {
+    "settings": {
+      "paneCount": 2,
+      "layout": "grid",
+      "sizes": {},
+      "fontSize": 14,
+      "zoom": 1,
+      "assign": "active",
+      "autoUnescape": true,
+      "legend": {
+        "red": "错误",
+        "orange": "待修改",
+        "yellow": "存疑",
+        "green": "正确",
+        "blue": "参考",
+        "purple": "其他"
+      },
+      "wrap": true,
+      "lineNumbers": true,
+      "jsonMarkdownStrings": false,
+      "columnTypes": {
+        "auditSheet|s1|D": "text"
+      },
+      "rawJsonDiffFormat": false
+    },
+    "panes": {
+      "A": {
+        "id": "A",
+        "cell": {
+          "token": "auditSheet",
+          "tokenType": "sheets",
+          "sheetId": "s1",
+          "sheetName": "测试表",
+          "cell": "A40",
+          "url": "https://example.com/sheets/auditSheet?sheet=s1",
+          "title": "功能对照"
+        },
+        "original": "苹果 香蕉 桃子",
+        "text": "旧版草稿保留验证",
+        "forcedType": null,
+        "mode": "edit",
+        "locked": false,
+        "fontSize": null,
+        "annotations": [],
+        "loadedAt": 1795674567822
+      },
+      "B": {
+        "id": "B",
+        "cell": {
+          "token": "auditSheet",
+          "tokenType": "sheets",
+          "sheetId": "s1",
+          "sheetName": "测试表",
+          "cell": "Q55",
+          "url": "https://example.com/sheets/auditSheet?sheet=s1",
+          "title": "功能对照"
+        },
+        "original": "保留锁定内容",
+        "text": "保留锁定内容",
+        "forcedType": null,
+        "mode": "preview",
+        "locked": true,
+        "fontSize": null,
+        "annotations": [],
+        "loadedAt": 1795674567417
+      },
+      "C": {
+        "id": "C",
+        "cell": {
+          "token": "auditSheet",
+          "tokenType": "sheets",
+          "sheetId": "s1",
+          "sheetName": "测试表",
+          "cell": "Z62",
+          "url": "https://example.com/sheets/auditSheet?sheet=s1",
+          "title": "功能对照"
+        },
+        "original": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"utf-8\">\n<title>HTML 预览测试</title>\n<style>\nbody { font-family: sans-serif; margin: 24px; color: #1f2937; }\n.card { padding: 20px; border: 1px solid #dbeafe; border-radius: 12px; background: #eff6ff; }\nbutton { padding: 8px 16px; border: 0; border-radius: 6px; background: #2563eb; color: white; cursor: pointer; }\ntable { margin: 16px 0; border-collapse: collapse; }\nth, td { padding: 8px 16px; border: 1px solid #cbd5e1; }\n</style>\n</head>\n<body>\n<div class=\"card\">\n  <h1>HTML 预览测试</h1>\n  <p>这是带样式和交互的示例卡片。</p>\n  <table><tr><th>格式</th><th>状态</th></tr><tr><td>HTML</td><td>已准备</td></tr></table>\n  <button onclick=\"document.getElementById('result').textContent='点击成功：HTML 交互正常！'\">点我测试</button>\n  <p id=\"result\">等待点击</p>\n</div>\n</body>\n</html>",
+        "text": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"utf-8\">\n<title>HTML 预览测试</title>\n<style>\nbody { font-family: sans-serif; margin: 24px; color: #1f2937; }\n.card { padding: 20px; border: 1px solid #dbeafe; border-radius: 12px; background: #eff6ff; }\nbutton { padding: 8px 16px; border: 0; border-radius: 6px; background: #2563eb; color: white; cursor: pointer; }\ntable { margin: 16px 0; border-collapse: collapse; }\nth, td { padding: 8px 16px; border: 1px solid #cbd5e1; }\n</style>\n</head>\n<body>\n<div class=\"card\">\n  <h1>HTML 预览测试</h1>\n  <p>这是带样式和交互的示例卡片。</p>\n  <table><tr><th>格式</th><th>状态</th></tr><tr><td>HTML</td><td>已准备</td></tr></table>\n  <button onclick=\"document.getElementById('result').textContent='点击成功：HTML 交互正常！'\">点我测试</button>\n  <p id=\"result\">等待点击</p>\n</div>\n</body>\n</html>",
+        "forcedType": null,
+        "mode": "preview",
+        "locked": false,
+        "fontSize": null,
+        "annotations": [],
+        "loadedAt": 1795674430305
+      },
+      "D": {
+        "id": "D",
+        "cell": {
+          "token": "auditSheet",
+          "tokenType": "sheets",
+          "sheetId": "s1",
+          "sheetName": "测试表",
+          "cell": "Z63",
+          "url": "https://example.com/sheets/auditSheet?sheet=s1",
+          "title": "功能对照"
+        },
+        "original": "http://localhost:8766/page.html",
+        "text": "http://localhost:8766/page.html",
+        "forcedType": null,
+        "mode": "preview",
+        "locked": false,
+        "fontSize": null,
+        "annotations": [],
+        "loadedAt": 1795674430405
+      },
+      "E": {
+        "id": "E",
+        "cell": {
+          "token": "auditSheet",
+          "tokenType": "sheets",
+          "sheetId": "s1",
+          "sheetName": "测试表",
+          "cell": "Z64",
+          "url": "https://example.com/sheets/auditSheet?sheet=s1",
+          "title": "功能对照"
+        },
+        "original": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"utf-8\">\n<title>HTML 预览测试</title>\n<style>\nbody { font-family: sans-serif; margin: 24px; color: #1f2937; }\n.card { padding: 20px; border: 1px solid #dbeafe; border-radius: 12px; background: #eff6ff; }\nbutton { padding: 8px 16px; border: 0; border-radius: 6px; background: #2563eb; color: white; cursor: pointer; }\ntable { margin: 16px 0; border-collapse: collapse; }\nth, td { padding: 8px 16px; border: 1px solid #cbd5e1; }\n</style>\n</head>\n<body>\n<div class=\"card\">\n  <h1>HTML 预览测试</h1>\n  <p>这是带样式和交互的示例卡片。</p>\n  <table><tr><th>格式</th><th>状态</th></tr><tr><td>HTML</td><td>已准备</td></tr></table>\n  <button onclick=\"document.getElementById('result').textContent='点击成功：HTML 交互正常！'\">点我测试</button>\n  <p id=\"result\">等待点击</p>\n</div>\n</body>\n</html>",
+        "text": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"utf-8\">\n<title>HTML 预览测试</title>\n<style>\nbody { font-family: sans-serif; margin: 24px; color: #1f2937; }\n.card { padding: 20px; border: 1px solid #dbeafe; border-radius: 12px; background: #eff6ff; }\nbutton { padding: 8px 16px; border: 0; border-radius: 6px; background: #2563eb; color: white; cursor: pointer; }\ntable { margin: 16px 0; border-collapse: collapse; }\nth, td { padding: 8px 16px; border: 1px solid #cbd5e1; }\n</style>\n</head>\n<body>\n<div class=\"card\">\n  <h1>HTML 预览测试</h1>\n  <p>这是带样式和交互的示例卡片。</p>\n  <table><tr><th>格式</th><th>状态</th></tr><tr><td>HTML</td><td>已准备</td></tr></table>\n  <button onclick=\"document.getElementById('result').textContent='点击成功：HTML 交互正常！'\">点我测试</button>\n  <p id=\"result\">等待点击</p>\n</div>\n</body>\n</html>",
+        "forcedType": null,
+        "mode": "preview",
+        "locked": false,
+        "fontSize": null,
+        "annotations": [],
+        "loadedAt": 1795674430506
+      },
+      "F": {
+        "id": "F",
+        "cell": {
+          "token": "auditSheet",
+          "tokenType": "sheets",
+          "sheetId": "s1",
+          "sheetName": "测试表",
+          "cell": "Z65",
+          "url": "https://example.com/sheets/auditSheet?sheet=s1",
+          "title": "功能对照"
+        },
+        "original": "http://localhost:8766/page.html",
+        "text": "http://localhost:8766/page.html",
+        "forcedType": null,
+        "mode": "preview",
+        "locked": false,
+        "fontSize": null,
+        "annotations": [],
+        "loadedAt": 1795674430606
+      }
+    },
+    "activePane": "A"
+  },
+  "ann:auditSheet|s1|A40": {
+    "h": "1fhyw67ajwx:8",
+    "list": [
+      {
+        "id": "4mjle2xb6hr5",
+        "start": 0,
+        "end": 2,
+        "kind": "color",
+        "color": "red",
+        "source": "manual"
+      },
+      {
+        "id": "vbf87db46iax",
+        "start": 3,
+        "end": 5,
+        "kind": "note",
+        "note": "审阅备注",
+        "source": "manual"
+      }
+    ],
+    "t": 1795674568225
+  }
+}
