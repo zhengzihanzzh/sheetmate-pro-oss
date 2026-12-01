@@ -9,7 +9,7 @@ import { formatJson, formatXml, minifyJson, reescapeText, resolveContent, unesca
 import { annCmClass, coloredHtml, textStats } from '../lib/annotate';
 import { relocate } from '../lib/annotate';
 import { clearPaneHighlights, rawToRendered, renderedToRaw, setPaneHighlights } from '../lib/textindex';
-import { closePane, confirmUnsaved, copyHtml, copyText, requestReveal, setSettings, toast, updatePane, useStore } from '../lib/store';
+import { closePane, confirmUnsaved, copyHtml, copyText, requestReveal, setSettings, toast, updatePane, useStore, visiblePanes } from '../lib/store';
 import { EDITABLE_TYPES, FONT_MAX, FONT_MIN, PALETTE, TYPE_LABELS, type Annotation, type ContentType, type PaneId, type ViewMode } from '../lib/types';
 
 const TYPE_OPTIONS: ContentType[] = ['markdown', 'text', 'json', 'xml', 'html', 'mermaid', 'dialog', 'images', 'audio', 'video', 'url', 'table'];
@@ -131,6 +131,29 @@ function buildPreviewHighlights(root: HTMLElement, paneId: PaneId, paneText: str
   return (groups.get('sm-s')?.length || 0) + (groups.get('sm-sc')?.length || 0);
 }
 
+/**
+ * Center a raw-text range inside this pane's own scroll container only.
+ * Adjusts that container's scrollTop directly; does not call scrollIntoView,
+ * so other panes, the sidepanel page, layout and local storage are untouched.
+ */
+function scrollRangeInPaneContainer(container: HTMLElement, root: HTMLElement, paneText: string, start: number, end: number) {
+  const flat = flattenText(root);
+  const mapped = rawToRendered(flat.text, paneText, start, end);
+  if (!mapped) return;
+  const [rs, re] = mapped;
+  const startNode = flat.nodes.find((item) => rs >= item.start && rs <= item.end);
+  const endNode = [...flat.nodes].reverse().find((item) => re >= item.start && re <= item.end);
+  if (!startNode || !endNode) return;
+  const range = document.createRange();
+  range.setStart(startNode.node, Math.max(0, rs - startNode.start));
+  range.setEnd(endNode.node, Math.min(endNode.node.length, Math.max(0, re - endNode.start)));
+  const rect = range.getBoundingClientRect();
+  if (!rect || (rect.width === 0 && rect.height === 0)) return;
+  const cRect = container.getBoundingClientRect();
+  const center = rect.top - cRect.top + rect.height / 2;
+  container.scrollTop = Math.max(0, container.scrollTop + center - container.clientHeight / 2);
+}
+
 function searchRanges(text: string, query: string, caseSensitive: boolean, regex: boolean) {
   const out: Array<[number, number]> = [];
   if (!query) return out;
@@ -182,16 +205,20 @@ function Pane({ id }: { id: PaneId }) {
   const stats = useMemo(() => textStats(pane.text), [pane.text]);
   const notes = useMemo(() => pane.annotations.filter((a) => a.kind === 'note'), [pane.annotations]);
   const searchHits = useMemo(() => searchRanges(pane.text, search.query, search.caseSensitive, search.regex), [pane.text, search.query, search.caseSensitive, search.regex]);
+  // Visible pane order matches the SearchBar total (visiblePanes); hidden or
+  // closed panes must not contribute their stale counts to the global index.
   const priorMatches = useMemo(() => {
-    const counts = useStore.getState().search.counts;
-    const ids: PaneId[] = ['A', 'B', 'C', 'D', 'E', 'F'];
+    const ids = visiblePanes();
     let acc = 0;
     for (const pid of ids) {
       if (pid === id) break;
-      acc += counts[pid] || 0;
+      acc += search.counts[pid] || 0;
     }
     return acc;
-  }, [id, search.counts]);
+  }, [id, search.counts, settings.paneCount]);
+  const localIndex = search.current - priorMatches;
+  const currentRange: [number, number] | null =
+    search.query && localIndex >= 0 && localIndex < searchHits.length ? searchHits[localIndex] : null;
 
   useEffect(() => {
     const ro = new ResizeObserver((entries) => {
@@ -214,6 +241,20 @@ function Pane({ id }: { id: PaneId }) {
   }, [id, pane.text, pane.annotations, search.query, search.caseSensitive, search.regex, search.current, priorMatches, mode, resolved.body, renderTick]);
 
   useEffect(() => () => clearPaneHighlights(id), [id]);
+
+  // Scroll the current search match into view inside this pane's preview
+  // container only. Runs on first valid hit and on every next/previous move.
+  useEffect(() => {
+    if (!currentRange) return;
+    const container = scrollRef.current;
+    const root = previewRef.current;
+    if (!container || !root) return;
+    const [start, end] = currentRange;
+    const raf = requestAnimationFrame(() => {
+      scrollRangeInPaneContainer(container, root, pane.text, start, end);
+    });
+    return () => cancelAnimationFrame(raf);
+  }, [search.current, priorMatches, searchHits, pane.text, mode, resolved.body, renderTick, currentRange]);
 
   useEffect(() => {
     if (!reveal || reveal.paneId !== id) return;
@@ -441,7 +482,13 @@ function Pane({ id }: { id: PaneId }) {
                 lang={resolved.type === 'json' || resolved.type === 'dialog' ? 'json' : resolved.type === 'xml' || resolved.type === 'html' ? 'xml' : resolved.type === 'markdown' ? 'markdown' : 'none'}
                 fontSize={fontSize}
                 decos={decos}
-                scrollTo={reveal && reveal.paneId === id ? { from: reveal.start, to: reveal.end, seq: reveal.seq } : null}
+                scrollTo={
+                  reveal && reveal.paneId === id
+                    ? { from: reveal.start, to: reveal.end, seq: reveal.seq }
+                    : currentRange
+                      ? { from: currentRange[0], to: currentRange[1], seq: search.current }
+                      : null
+                }
                 onChange={onEditChange}
                 onSelectionEnd={onCmSelection}
                 onHoverPos={onCmHover}

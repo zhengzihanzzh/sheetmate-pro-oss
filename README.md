@@ -2,7 +2,7 @@
 
 飞书电子表格的纯本地 Chrome 侧边栏扩展。在表格里选中单元格，扩展把该单元格的内容按 Markdown、JSON、XML、HTML、图表、对话、图片/音频/视频、表格等类型渲染出来，并提供多窗口并行预览、跨窗口搜索、内容对比、标注和本地草稿编辑。
 
-- 当前版本：v1.3.0，历史变更见 [CHANGELOG.md](CHANGELOG.md)
+- 当前版本：v1.3.1，历史变更见 [CHANGELOG.md](CHANGELOG.md)
 - 技术栈：TypeScript + React + Vite，Manifest V3
 
 ## 安装
@@ -19,7 +19,7 @@ npm run build     # 类型检查 + 产出 dist/
 3. 打开飞书电子表格页面，点浏览器工具栏上的 SheetMate Pro 图标，侧边栏出现。
 4. 在表格里点选单元格，内容进入当前激活的窗口。
 
-预构建包见 Releases：<https://github.com/zhengzihanzzh/sheetmate-pro-oss/releases>（文件名 `SheetMate-Pro-v1.3.0-chrome.zip`）；解压后加载其中含 `manifest.json` 的 `dist/` 目录，即可跳过本地构建。
+预构建包见 Releases：<https://github.com/zhengzihanzzh/sheetmate-pro-oss/releases>（文件名 `SheetMate-Pro-v1.3.1-chrome.zip`）；解压后加载其中含 `manifest.json` 的 `dist/` 目录，即可跳过本地构建。
 
 扩展无需单独登录飞书；若打开的表格需要登录，先在浏览器中完成飞书登录，并确认拥有该表格的打开权限。
 
